@@ -88,3 +88,11 @@ n1 = Number(10)
 n2 = Number(20)
 
 print(n1 + n2)
+
+
+#static method
+class student:
+    @staticmethod
+    def college():
+        print("IMCC")
+student.college()              
