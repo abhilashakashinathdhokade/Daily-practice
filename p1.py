@@ -96,3 +96,13 @@ class student:
     def college():
         print("IMCC")
 student.college()              
+
+
+#class method
+class student:
+    count=0
+
+    @classmethod
+    def show_count(cls):
+        print("total:",cls.count)
+student.show_count()        
