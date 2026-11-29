@@ -14,3 +14,64 @@ class student:
 
 s1=student("abhi",99)
 print(s1)        
+
+
+#OOP
+class student:
+    def __init__(self,name,marks):
+        self.name=name
+        self.__marks=marks
+        
+     
+    def display(self):
+        print("name:",self.name)
+        print("marks:",self.__marks)
+
+    def set_marks(self,marks):
+        if marks>=0 and marks<100 :
+            self.__marks=marks
+        else:
+            print("invalid marks")
+    def get_marks(self):
+        return self.__marks
+
+    def show(self):
+        print("normal student")
+#inheritance
+class meritstudent(student):
+    def schlorship(self):
+        print("i got schlorship")
+    def show(self):
+        super().show()           #super()
+        #print("merit student")   #Method overriding
+#container class
+class department:
+    def __init__(self,name):
+        self.name=name
+        self.students=[]
+    
+    def add_student(self,student):
+        self.students.append(student)
+
+    def display_students(self):
+        for s in self.students:
+            print(s.name)
+
+
+
+            
+
+s1=student("abhi",99)
+s2=student("harshu",99)
+a1=meritstudent("abhi",50)
+a1.show()
+s1.set_marks(33)
+s1.get_marks()
+s1.display()
+a1.display()
+
+d=department("name")
+d.add_student(s1)
+d.add_student(s2)
+d.display_students()
+
