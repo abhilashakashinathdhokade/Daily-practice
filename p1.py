@@ -106,3 +106,14 @@ class student:
     def show_count(cls):
         print("total:",cls.count)
 student.show_count()        
+
+
+#destructor
+class student:
+    def __init__(self):
+        print("obj created")
+        
+    def __del__(self):
+        print("object destoryed")
+s=student()
+del s
