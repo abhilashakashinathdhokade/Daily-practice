@@ -29,4 +29,3 @@ def fun(name):
 print(fun("abhi"))
 
 
-#keywod arguments
