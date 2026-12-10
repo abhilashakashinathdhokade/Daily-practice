@@ -2,7 +2,6 @@
 # Create a class ATM with balance and amount. 
 # Use a thread to withdraw money and raise a ValueError if the withdrawal amount is greater than the balance.
 
-
 from threading import Thread
 
 class ATM:
