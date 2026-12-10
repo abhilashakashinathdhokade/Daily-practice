@@ -2,6 +2,7 @@
 # Create a class Student with name and marks. 
 # Raise a ValueError if marks are less than 0 or greater than 100, and display the result using a thread.
 
+
 from threading import Thread
 
 class Student:
