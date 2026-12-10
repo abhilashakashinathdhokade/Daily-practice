@@ -1,4 +1,4 @@
-# Q.Library Book Issue System (Difficult – 8 Marks)
+# Q.Library Book Issue System 
 # Create a Python program for a library management system:
 # 1.Create a class named LibraryBook with:
 #Book ID
