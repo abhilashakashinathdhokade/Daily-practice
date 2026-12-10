@@ -37,7 +37,7 @@ a=[x for x in range(2,11,2)]
 print(a)
 
 #Convert strings to uppercase
-a=["abhi","atharv","amit"]
+a=["abhi","aaku","amit"]
 b=[a.upper() for a in a]
 print(b)
     
