@@ -1,4 +1,4 @@
-# Q1. Bank Account Transaction System (Difficult – 8 Marks)
+# Q1. Bank Account Transaction System 
 # Create a Python program for a bank transaction system:
 
 # 1.Create a class named BankAccount with:
