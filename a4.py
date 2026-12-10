@@ -17,7 +17,7 @@ print(multiply(3,3))
 #Program 1: Check even or odd using a function
 
 def check(n):
-    if n%2 ==o:
+    if n%2 ==0:
         print("even")
     else:
         print("odd")    
