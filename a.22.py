@@ -22,9 +22,6 @@
 # Balance Update Thread
 # Display the updated balance after the transaction.
 
-
-
-
 from threading import Thread, Event
 
 class BankAccount:
