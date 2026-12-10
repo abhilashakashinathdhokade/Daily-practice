@@ -21,7 +21,6 @@
 #Inventory Update Thread
 #Display the updated copy count after issuing the book.
 
-
 from threading import Thread, Event
 
 class LibraryBook:
